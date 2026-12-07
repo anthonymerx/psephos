@@ -4,7 +4,7 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { chromium, firefox } from "playwright";
 
-const base = new URL(process.argv[2] || "https://antonsoo.github.io/psephos/").href;
+const base = new URL(process.argv[2] || "https://anthonymerx.github.io/psephos/").href;
 const out = resolve(process.argv[3] || "test-results/public-workshops");
 await mkdir(out, { recursive: true });
 const sha = (b) => createHash("sha256").update(b).digest("hex");
